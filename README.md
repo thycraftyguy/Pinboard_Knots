@@ -45,6 +45,7 @@ These materials are designed to:
 
 ## 🔖 Using and Sharing the Resources
 
+This repository is released under the MIT licence. See the LICENSE file for details.
 You are welcome to use, adapt and share these resources. Please retain the book references and appropriate credit when sharing them.
 
 ---
